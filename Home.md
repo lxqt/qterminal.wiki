@@ -1,1 +1,7 @@
 Welcome to the qterminal wiki!
+
+# FAQ
+
+## Colored emojis are in black and white. How to fix it?
+
+Some fontconfig tricks might be needed to get colored emojis. See https://github.com/lxqt/qterminal/issues/627.
