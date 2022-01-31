@@ -1,4 +1,4 @@
-Welcome to the qterminal wiki!
+#### Welcome to the QTerminal Wiki!
 
 # FAQ
 
