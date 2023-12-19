@@ -2,6 +2,39 @@
 
 # FAQ
 
+## How to set monospace?
+
+Having monospace defined is important for some apps, especially terminal emulators and code editors.
+
+Supposing that you prefer DejaVu for monospace (replace it with another font otherwise), create `~/.config/fontconfig/conf.d/0-mono.conf` as:
+
+```xml
+<?xml version='1.0'?>
+<!DOCTYPE fontconfig SYSTEM 'fonts.dtd'>
+<fontconfig>
+ <!-- To fix monospace: -->
+ <alias>
+  <family>monospace</family>
+  <prefer>
+   <family>DejaVu Sans Mono</family>
+  </prefer>
+ </alias>
+ <alias>
+  <family>serif</family>
+  <prefer>
+   <family>DejaVu Serif</family>
+  </prefer>
+ </alias>
+ <alias>
+  <family>sans-serif</family>
+  <prefer>
+   <family>DejaVu Sans</family>
+  </prefer>
+ </alias>
+</fontconfig>
+
+```
+
 ## Colored emojis are in black and white. How to fix it?
 
 Some fontconfig tricks might be needed to get colored emojis (→ https://github.com/lxqt/qterminal/issues/627).
