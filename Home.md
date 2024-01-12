@@ -2,9 +2,9 @@
 
 # FAQ
 
-## How to set monospace?
+## How to set my preferred font for monospace?
 
-Having monospace defined is important for some apps, especially terminal emulators and code editors.
+Using a good font for monospace is important for good user experience in some apps, especially terminal emulators and code editors.
 
 Supposing that you prefer DejaVu for monospace (replace it with another font otherwise), create `~/.config/fontconfig/conf.d/0-mono.conf` as:
 
@@ -34,6 +34,8 @@ Supposing that you prefer DejaVu for monospace (replace it with another font oth
 </fontconfig>
 
 ```
+
+Not that it may not be a good idea to put this file at a global place (ex: `/usr/share/fontconfig`), as different users may have different preferences.
 
 ## Colored emojis are in black and white. How to fix it?
 
