@@ -37,7 +37,7 @@ Supposing that you prefer DejaVu for monospace (replace it with another font oth
 
 Not that it may not be a good idea to put this file at a global place (ex: `/usr/share/fontconfig`), as different users may have different preferences.
 
-## Colored emojis are in black and white. How to fix it?
+## How to fix colored emojis that are in black and white?
 
 Some fontconfig tricks might be needed to get colored emojis (→ https://github.com/lxqt/qterminal/issues/627).
 
@@ -78,6 +78,20 @@ Supposing that you have installed a font like `noto-fonts-emoji`, create `~/.con
 
 Then, colored emojis will be shown by Qt apps, QTerminal included.
 
-## How to disable completely a shortcut?
+## How to disable a shortcut completely?
 
 Press any modifier key in the shortcut field.
+
+## How to launch an instance to execute a command and keep its window open?
+
+Create a `script.sh` like this:
+
+```sh
+#!/bin/bash
+# Do your work here!
+read
+```
+
+make it executable, and run it with `qterminal -e script.sh`.
+
+To close the window after the execution is finished, press `Enter` in it.
