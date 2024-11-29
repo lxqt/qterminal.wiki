@@ -35,7 +35,7 @@ Supposing that you prefer DejaVu for monospace (replace it with another font oth
 
 ```
 
-Not that it may not be a good idea to put this file at a global place (ex: `/usr/share/fontconfig`), as different users may have different preferences.
+Note that it may not be a good idea to put this file at a global place (ex: `/usr/share/fontconfig`), as different users may have different preferences.
 
 ## How to fix colored emojis that are in black and white?
 
