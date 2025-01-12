@@ -95,3 +95,11 @@ read
 make it executable, and run it with `qterminal -e script.sh`.
 
 To close the window after the execution is finished, press `Enter` in it.
+
+## How to add a custom color scheme as user?
+
+Make the directory `~/.local/share/qterminal/color-schemes/` and put your custom color scheme inside it.
+
+Also, make sure that the name of your color scheme is different from those of QTerminal's schemes, because the latter will take priority.
+
+Please note that `~/.config/qterminal.org/color-schemes/` is deprecated.
