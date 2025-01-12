@@ -102,4 +102,4 @@ Make the directory `~/.local/share/qterminal/color-schemes/` and put your custom
 
 Also, make sure that the name of your color scheme is different from those of QTerminal's schemes, because the latter will take priority.
 
-Please note that `~/.config/qterminal.org/color-schemes/` is deprecated.
+*NOTE:* The directory `~/.config/qterminal.org/color-schemes/` is deprecated and should not be used.
