@@ -4,7 +4,7 @@
 
 ## How to set my preferred font for monospace?
 
-Using a good font for monospace is important for a good UX in some apps, especially terminal emulators and code editors.
+Having a good default monospace is important for a good UX in some Qt apps, especially terminal emulators and code editors. With LXQt ≥ 2.4, it can be set in LXQt Appearance Configuration → Font → Monospace. But the following method can be used everywhere. It overrides LXQt settings too.
 
 Supposing that you prefer DejaVu for monospace (replace it with another font otherwise), create `~/.config/fontconfig/conf.d/0-mono.conf` as:
 
