@@ -98,7 +98,9 @@ To close the window after the execution is finished, press `Enter` in it.
 
 ## How to add a custom color scheme as user?
 
-Make the directory `~/.local/share/qterminal/color-schemes/` and put your custom color scheme inside it.
+Create the directory `~/.local/share/qterminal/color-schemes/` and put your custom color scheme inside it. See https://github.com/lxqt/qtermwidget/tree/master/lib/color-schemes for examples of existing color schemes.
+
+Once you have defined your color scheme, you can select it in QTerminal under File → Preferences → Appearance → Color scheme.
 
 Also, make sure that the name of your color scheme is different from those of QTerminal's schemes, because the latter will take priority.
 
